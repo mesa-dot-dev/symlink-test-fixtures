@@ -1,0 +1,2 @@
+This file is tracked and should always be visible in mesafs.
+It exists to ensure the gitignore-nested/ directory is part of the git tree.
